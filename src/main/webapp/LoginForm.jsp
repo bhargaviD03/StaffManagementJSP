@@ -9,7 +9,7 @@
 <body>
 <div class="row">
 <div class=col-6>
-<img src="../img/girl-img.jpg" alt="img"/>
+<img src="img/girl-img.jpg" alt="img"/>
 </div>
 <div class=col-6>
 <form method="post" action="LoginForm">
